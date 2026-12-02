@@ -1,5 +1,6 @@
 # Full-Spacetime 2D $(r,\theta)$ Spin-3/2 Rarita–Schwinger Gravitino Zero Modes, Exact $S_T/S_C$ Symmetries, and the $\mathcal{N}=2$ Super-Schwarzian ($\mathrm{SU}(1,1|1)$) on 1/4-BPS 4D Kerr–Newman–AdS₄
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760109.svg)](https://doi.org/10.5281/zenodo.24760109)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Standalone, zero-finite-difference 2D $(r,\theta)$ 16-component coupled Rarita–Schwinger gravitino spectral solver, exact symmetry proofs, converged datasets, publication manuscript, and 14-gate non-circular verification harness on rotating charged 4D Kerr–Newman–$\mathrm{AdS}_4$ black holes in $\mathcal{N}=2$ gauged supergravity — completing the full $\mathrm{SU}(1,1|1)$ Super-Schwarzian supermultiplet alongside Paper I ([`10.5281/zenodo.24717016`](https://doi.org/10.5281/zenodo.24717016)) and Paper II ([`10.5281/zenodo.24738198`](https://doi.org/10.5281/zenodo.24738198)).

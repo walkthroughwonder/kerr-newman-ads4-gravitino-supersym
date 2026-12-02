@@ -6,8 +6,16 @@ authors:
   - family-names: Rosero
     given-names: Edwin
 repository-code: "https://github.com/walkthroughwonder/kerr-newman-ads4-gravitino-supersym"
+doi: "10.5281/zenodo.24760109"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24760109"
+    description: "Concept DOI representing all versions (resolves to latest release)"
+  - type: doi
+    value: "10.5281/zenodo.24760110"
+    description: "Version v1.0.0 Zenodo archival release"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-02"
 keywords:
   - quantum gravity
