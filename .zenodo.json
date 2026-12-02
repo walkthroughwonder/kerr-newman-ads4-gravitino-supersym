@@ -1,0 +1,36 @@
+{
+  "title": "Full-Spacetime 2D (r, theta) Spin-3/2 Rarita-Schwinger Gravitino Zero Modes, Exact S_T/S_C Symmetries, and the N=2 Super-Schwarzian (SU(1,1|1)) on 1/4-BPS 4D Kerr-Newman-AdS4",
+  "upload_type": "software",
+  "description": "Standalone zero-finite-difference 16-component coupled spin-3/2 Rarita-Schwinger Carter-tetrad spectral solver, exact pointwise S_T/S_C symmetry proofs establishing strict positivity of thermal one-loop gravitino pair determinants, converged 7-radius and 3-path datasets, 100% JSON-driven publication figures, 14-gate non-circular verification harness, and 12-page publication manuscript completing the full 4D N=2 SU(1,1|1) Super-Schwarzian supermultiplet on rotating 1/4-BPS Kerr-Newman-AdS4 black holes.",
+  "creators": [
+    {
+      "name": "Rosero, Edwin",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum gravity",
+    "gauged supergravity",
+    "Rarita-Schwinger",
+    "gravitino",
+    "Kerr-Newman-AdS4",
+    "1/4-BPS black holes",
+    "Super-Schwarzian",
+    "SU(1,1|1)",
+    "PT symmetry",
+    "spectral methods"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24738198",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24717016",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Full-Spacetime 2D (r, theta) Spin-3/2 Rarita-Schwinger Gravitino Zero Modes, Exact S_T/S_C Symmetries, and the N=2 Super-Schwarzian (SU(1,1|1)) on 1/4-BPS 4D Kerr-Newman-AdS4"
+message: "If you use this software, proofs, or datasets, please cite this artifact."
+type: software
+authors:
+  - family-names: Rosero
+    given-names: Edwin
+repository-code: "https://github.com/walkthroughwonder/kerr-newman-ads4-gravitino-supersym"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - quantum gravity
+  - gauged supergravity
+  - Rarita-Schwinger
+  - gravitino
+  - Kerr-Newman-AdS4
+  - 1/4-BPS black holes
+  - Super-Schwarzian
+  - PT symmetry
+  - spectral methods
